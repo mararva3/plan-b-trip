@@ -126,3 +126,19 @@ The project includes 15 automated scenario checks. The interactive flow has also
 ChatGPT assisted with the interface design, front-end implementation and demo interactions. AI assistance in creating the mockup is separate from the application's proposed intelligent component: the app does not call an AI service at runtime.
 
 This submission is a clickable HW1 prototype using pre-loaded examples. Future iterations could connect verified venue, weather and route data, expand the recommendation catalog and evaluate recommendations using explicit user feedback. Those integrations are outside the current submission.
+
+
+### Destination search
+City suggestions use Open-Meteo Geocoding (GeoNames data), requiring internet. Selecting a result fills its country. Ambiguous city names show region/country choices. Manual country selection remains available if lookup fails. Only search text is sent to Open-Meteo; no credentials or other trip fields. Free endpoint is intended for non-commercial use. Currency conversions remain the bundled reference snapshot, not live rates.
+
+
+### For You and Share a find
+The navigation is Home / Itinerary / For You / Profile; Saved is in Profile. For You uses illustrative inspiration cards (the same starter catalogue across destinations), ranked by selected interests. It does not retrieve real local venues or events. Two explicitly labelled sample traveller posts demonstrate the community layout. New finds are local to this browser and filtered by exact destination text and optional event date within the selected trip. Saved discovery ideas can be added to a day; overlaps and midnight crossings are blocked. Opening hours, travel feasibility and community moderation are not connected. Live multi-user sharing requires a backend. Logout clears local finds along with the demo session.
+
+
+### Saved collections
+Saved Plan B ideas keep their source trip, day and original activity; discovery ideas are grouped under For You. The same idea can be saved for different activities. Replacement is revalidated against current time, budget, conditions and next stop and still requires preview and confirmation. Older saves without a source are shown under Earlier saved ideas. Collections and their source references persist locally and clear on logout.
+
+
+### Prototype data and external sources
+Notices, venues, community examples, route estimates and costs remain illustrative; no live weather or venue verification is connected. Currency conversions use a static ECB snapshot dated 8 December 2026, not live rates. Source: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . City search: GeoNames data via Open-Meteo (https://open-meteo.com/ and https://www.geonames.org/). Requires internet. Trips and posts persist only in this browser. These details were moved out of the main screens during visual cleanup.

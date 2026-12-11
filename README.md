@@ -10,7 +10,7 @@ This second version builds on the HW1 prototype and incorporates feedback from f
 
 ## HW2 report
 
-[Read the user feedback and redesign report]([report/PlanB_Trip_HW2_Report_Final.pdf](https://github.com/mararva3/plan-b-trip/blob/main/report/PlanB_Trip_HW2_Report.pdf))
+[Read the user feedback and redesign report](https://github.com/mararva3/plan-b-trip/blob/main/report/PlanB_Trip_HW2_Report.pdf)
 
 The report documents the feedback received from each reviewer team, the changes implemented, and the reasons for not adopting certain suggestions. It also includes screenshots comparing the two versions.
 
